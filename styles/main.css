@@ -1,0 +1,103 @@
+body {
+    background-color: #ececec;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(to bottom, #1e3c72, #2a5298);
+    padding: 40px 20px;
+    color: white;
+    position: relative;
+    border-bottom: 4px solid #00f2fe;
+}
+
+.logo {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    height: 70px;
+    filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.5));
+}
+
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    min-height: 600px;
+}
+
+aside {
+    width: 250px;
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+
+#nav_menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#nav_menu li {
+    position: relative;
+    border-bottom: 1px solid #444;
+}
+
+#nav_menu a {
+    display: block;
+    padding: 15px 20px;
+    color: #ddd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#nav_menu a:hover {
+    background-color: #444;
+    color: #00f2fe;
+    font-style: italic; 
+}
+
+#nav_menu ul ul {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 250px; 
+    background-color: #444;
+    width: 200px;
+    z-index: 100;
+}
+
+#nav_menu li:hover > ul {
+    display: block;
+}
+
+.circle-list {
+    list-style-type: circle;
+    margin-left: 40px;
+}
+
+main {
+    flex: 1;
+    padding: 40px;
+}
+
+.float-right {
+    float: right;
+    margin: 0 0 20px 20px;
+    max-width: 250px;
+    border: 5px solid #eee;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    font-size: 0.9em;
+}
